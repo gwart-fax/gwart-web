@@ -237,14 +237,17 @@ export function Privacy() {
 
       <Section id="delete" label="Deleting your account">
         <p>
-          Email <Mail /> from any address and ask for your account to be deleted. Say which
-          username it is. Requests are answered <strong>within 30 days</strong>, and in practice
-          much sooner. The same address works if you only want a copy of your data, or a
-          correction.
+          In the app, go to <strong>Account &rsaquo; Delete account</strong> and enter your
+          password. It happens straight away.
+        </p>
+        <p>
+          If you can&rsquo;t get into the app, email <Mail /> from any address and ask for your
+          account to be deleted. Say which username it is. Requests are answered{' '}
+          <strong>within 30 days</strong>, and in practice much sooner. The same address works if
+          you only want a copy of your data, or a correction.
         </p>
         <p className="meta">
-          The app doesn&rsquo;t have a delete button yet, so for now this is the way to do it.
-          Deletion itself is automated, so a request is carried out in full rather than
+          Deletion itself is automated, so an emailed request is carried out in full rather than
           approximated by hand. You can link straight here with{' '}
           <a href="/privacy#delete">gwartfax.com/privacy#delete</a>.
         </p>
